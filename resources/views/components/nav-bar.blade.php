@@ -46,6 +46,18 @@
                   >ClassRoom
                 </x-nav-link>
 
+                <x-nav-link 
+                  href="/Teacher"
+                  :active="request()->is('Teacher')"
+                  >Teacher
+                </x-nav-link>
+
+                <x-nav-link 
+                  href="/Subject"
+                  :active="request()->is('Subject')"
+                  >Subject
+                </x-nav-link>
+
               
             </div>
           </div>
@@ -130,6 +142,18 @@
                   href="/classroom"
                   :active="request()->is('classroom')"
                   >ClassRoom
+                </x-nav-link>
+
+                <x-nav-link 
+                  href="/Teacher"
+                  :active="request()->is('Teacher')"
+                  >Teacher
+                </x-nav-link>
+
+                <x-nav-link 
+                  href="/Subject"
+                  :active="request()->is('Subject')"
+                  >Subject
                 </x-nav-link>
         
       </div>

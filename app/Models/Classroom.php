@@ -12,6 +12,6 @@ class Classroom extends Model
 
     public function classroom()
     {
-        return $this->belongsto(classroom::class, 'classroom_id');
+        return $this->hasMany(classroom::class, 'classroom_id');
     }
 }
