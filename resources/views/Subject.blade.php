@@ -19,18 +19,17 @@
         </tr>
       </thead>
       <tbody class="bg-white divide-y divide-gray-200">
-       @foreach ( $Subject as $Subject )
+       @foreach ( $subjects as $subject )
         <tr class="hover:bg-gray-100 transition-colors duration-200">
           <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-900 font-medium">
             {{$loop->iteration}}
           </td>
           <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-700">
-            {{$Subject['name']}}
+            {{$subject['name']}}
           </td>
           <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-700">
-            {{$Subject['Description']}}
+            {{$subject['description']}}
           </td>
-          
         </tr>
        @endforeach
       </tbody>

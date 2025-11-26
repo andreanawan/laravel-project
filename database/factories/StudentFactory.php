@@ -18,12 +18,13 @@ class StudentFactory extends Factory
     public function definition(): array
     {
         return [
-            'name' => $this->faker->name(),
-            'bhrithdate' => $this->faker->date(),
-            'classroom_id' => classroom::factory(),
-            'gmail' => $this->faker->unique()->safeEmail(),
+            'nama' => $this->faker->name(),
+            'classroom_id' => Classroom::factory(),
             'address' => $this->faker->address(),
-            'gender' => $this->faker->randomElement(['laki-laki', 'perempuan']),
+            'phone' => $this->faker->phoneNumber(),
+            'email' => $this->faker->unique()->safeEmail(),
+            'date_of_birth' => $this->faker->date(),
+            'gender' => $this->faker->randomElement(['Laki-laki', 'Perempuan']),
         ];
     }
-}       
+}

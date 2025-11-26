@@ -13,12 +13,13 @@ return new class extends Migration
     {
         Schema::create('students', function (Blueprint $table) {
             $table->id();
-            $table->string('name');
-            $table->string('bhrithdate');
+            $table->string('nama');
+            $table->string('email')->unique();
             $table->integer('classroom_id');
-            $table->string('gmail');
             $table->string('address');
+            $table->string('phone');
             $table->string('gender');
+            $table->date('date_of_birth');  
             $table->timestamps();
         });
     }

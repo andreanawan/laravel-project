@@ -8,4 +8,13 @@ use Illuminate\Database\Eloquent\Model;
 class Guardian extends Model
 {
     use HasFactory;
+
+    protected $fillable = [
+        'nama',
+        'job',
+        'email',
+        'address',
+        'phone',
+        'gender',
+    ];
 }

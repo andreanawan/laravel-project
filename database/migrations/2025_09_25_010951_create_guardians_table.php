@@ -13,14 +13,16 @@ return new class extends Migration
     {
         Schema::create('guardians', function (Blueprint $table) {
             $table->id();
-            $table->string('name');
+            $table->string('nama');
             $table->string('job');
-            $table->string('phone');
-            $table->string('email');
             $table->string('address');
+            $table->string('phone')->unique();
+            $table->string('email')->unique();
+            $table->string('gender');
             $table->timestamps();
         });
-    } 
+    }
+
     /**
      * Reverse the migrations.
      */

@@ -14,8 +14,8 @@ class SubjectSeeder extends Seeder
      */
     public function run(): void
     {
-        Subject::factory(5)
-        ->hasTeacher()
+        Subject::factory(7)
+        ->hasTeachers()
         ->create();
     }
 }

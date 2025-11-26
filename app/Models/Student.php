@@ -5,13 +5,26 @@ namespace App\Models;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 
+
 class Student extends Model
 {
     /** @use HasFactory<\Database\Factories\StudentFactory> */
     use HasFactory;
 
-    public function classroom()
+    protected $fillable = [
+        'nama',
+        'email',
+        'classroom_id',
+        'address',
+        'phone',
+        'gender',
+        'date_of_birth',
+    ];
+
+    protected $with = ['classroom'];
+
+     public function classroom()
     {
-        return $this->belongsto(classroom::class, 'classroom_id');
+        return $this->belongsTo(Classroom::class, 'classroom_id');
     }
 }

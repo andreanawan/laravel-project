@@ -9,9 +9,18 @@ class Teacher extends Model
 {
     /** @use HasFactory<\Database\Factories\TeacherFactory> */
     use HasFactory;
+      protected $fillable = [
+        'name',
+        'email',
+        'phone',
+        'address',
+        'subject_id',
+    ];
 
-    public function Subject()
+    protected $with = ['subject'];
+
+    public function subject() 
     {
-        return $this->belongsto(Subject::class, 'Subject_id');
+        return $this->belongsTo(Subject::class, 'subject_id');
     }
 }

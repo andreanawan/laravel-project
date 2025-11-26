@@ -20,8 +20,8 @@ class TeacherFactory extends Factory
         return [
             'name' => $this->faker->name(),
             'subject_id' => Subject::factory(),
-            'phone' => $this->faker->unique(),
-            'gmail' => $this->faker->unique()->safeEmail(),
+            'phone' => $this->faker->phoneNumber(),
+            'email' => $this->faker->unique()->safeEmail(),
             'address' => $this->faker->address(),
         ];
     }

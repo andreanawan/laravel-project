@@ -17,8 +17,15 @@ class ClassroomFactory extends Factory
     public function definition(): array
     {
         return [
-            'name' => $this->faker->name(),
-            'classroom' => $this->faker->randomElement(['11 pplg 2', '11 pplg 1', '12 pplg 1', '12 pplg 2']),
+            'name' => $this->faker->unique()->randomElement([
+                '12 PPLG 1',
+                '12 PPLG 2',
+                '11 PPLG 2',
+                '11 PPLG 1',
+                '10 PPLG 1',
+                '10 PPLG 2',
+                '10 PPLG 3',
+            ]),
         ];
     }
 }

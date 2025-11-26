@@ -9,14 +9,20 @@ use Illuminate\Database\Eloquent\Factories\Factory;
  */
 class GuardianFactory extends Factory
 {
+    /**
+     * Define the model's default state.
+     *
+     * @return array<string, mixed>
+     */
     public function definition(): array
     {
         return [
-            'name'   => $this->faker->name(),
-            'job'    => $this->faker->jobTitle(),
-            'phone'  => $this->faker->phoneNumber(),
-            'email'  => $this->faker->unique()->safeEmail(),
-            'address'=> $this->faker->address(),
+            'nama' => $this->faker->name(),
+            'job' => $this->faker->jobTitle(),
+            'address' => $this->faker->address(),
+            'phone' => $this->faker->phoneNumber(),
+            'email' => $this->faker->unique()->safeEmail(),
+            'gender' => $this->faker->randomElement(['Laki-laki', 'Perempuan']),
         ];
     }
 }

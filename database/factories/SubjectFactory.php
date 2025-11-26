@@ -17,8 +17,16 @@ class SubjectFactory extends Factory
     public function definition(): array
     {
         return [
-            'name' => $this->faker->name(),
-            'subject' => $this->faker->randomElement(['Web Developer', 'Mobile Developer', 'Iot', 'Informatika', 'Game']),
+            'name' => $this->faker->unique()->randomElement([
+                'Mobile Development',
+                'Web Development',
+                'Desktop App Development',
+                'Informatika',
+                'Bahasa Jawa',
+                'Olahraga',
+                'Seni Budaya',            
+            ]),
+            'description' => $this->faker->sentence(6,true),
         ];
     }
 }
